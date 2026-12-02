@@ -27,7 +27,7 @@ A lightweight Python script to identify the hardware manufacturer of a device us
 ## Usage
 Run the script from your terminal and enter a MAC address when prompted:
 ```cmd
-python mac.py
+python maclookup.py
 ```
 
 **Example:**
